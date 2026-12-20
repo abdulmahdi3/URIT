@@ -61,9 +61,11 @@ on Windows 10.
 
 ### Coming from URIT 1
 
-Run the URIT 2 installer. It offers to remove URIT 1, and the first time URIT 2
-starts it brings over what URIT 1 kept on your computer: chats, workspaces,
-settings, API keys, your account sign-in, memories, skills and the archive.
+URIT 1 on Windows offers URIT 2 as its own update: **Restart to update**, or
+close URIT 1, and URIT 2 takes its place. You can also run the URIT 2 installer
+yourself; it offers to remove URIT 1. Either way, the first time URIT 2 starts
+it brings over what URIT 1 kept on your computer: chats, workspaces, settings,
+API keys, your account sign-in, memories, skills and the archive.
 
 - Nothing in URIT 1's own folder (`%APPDATA%\urterminal`) is changed or
   removed. Once you are settled you can delete it to free the space.
