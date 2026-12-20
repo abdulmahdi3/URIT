@@ -1,0 +1,18 @@
+{
+  "version": "2026.07.16",
+  "updated": "2026-07-16",
+  "note": "Server-fetched Uregant model catalog (UREGANT_PLAN.md §4.5). Fetched, schema-validated and cached by src/main/uregant/catalog.ts; the app falls back to the built-in snapshot in src/shared/uregantModels.ts if this is unreachable or invalid.",
+  "models": [
+    { "name": "Qwen3-4B", "ollamaTag": "qwen3:4b", "params": "4B", "minVramGb": 4, "downloadSizeGb": 2.6, "tools": "reliable", "status": "verified", "note": "Best tiny agent default" },
+    { "name": "Phi-4-mini", "ollamaTag": "phi4-mini:3.8b", "params": "3.8B", "minVramGb": 4, "downloadSizeGb": 2.5, "tools": "usable", "status": "verified", "note": "Native fn-call, CPU-friendly" },
+    { "name": "Qwen3.5-9B", "ollamaTag": "qwen3.5:9b", "params": "9B", "minVramGb": 6, "downloadSizeGb": 5.5, "tools": "reliable", "status": "atlas", "note": "\"best budget pick\" (claim unverified)" },
+    { "name": "IBM Granite 4.0 H-Tiny", "ollamaTag": "granite4:tiny-h", "params": "7B/1B", "minVramGb": 6, "downloadSizeGb": 4.5, "tools": "usable", "status": "verified", "note": "Flat KV cache → cheap long context" },
+    { "name": "Qwen3-8B", "ollamaTag": "qwen3:8b", "params": "8B", "minVramGb": 5, "downloadSizeGb": 5.2, "tools": "reliable", "status": "verified", "note": "Best all-rounder on 8GB" },
+    { "name": "Qwen3-14B", "ollamaTag": "qwen3:14b", "params": "14B", "minVramGb": 9, "downloadSizeGb": 9, "tools": "reliable", "status": "verified", "note": "Workhorse for 12GB cards" },
+    { "name": "gpt-oss-20B", "ollamaTag": "gpt-oss:20b", "params": "21B/3.6B", "minVramGb": 16, "downloadSizeGb": 13, "tools": "reliable", "status": "verified", "note": "o3-mini-parity, visible CoT" },
+    { "name": "GLM-4.7-Flash", "ollamaTag": "glm-4.7-flash", "params": "30B/3B", "minVramGb": 18, "downloadSizeGb": 19, "tools": "usable", "status": "atlas", "note": "Strong coding+tools, MIT" },
+    { "name": "Qwen3-30B-A3B-Thinking", "ollamaTag": "qwen3:30b-a3b-thinking-2507-q4_K_M", "params": "30B/3B", "minVramGb": 22, "downloadSizeGb": 19, "tools": "reliable", "status": "verified", "note": "Best reasoning-per-GB" },
+    { "name": "Qwen3-Coder-30B-A3B", "ollamaTag": "qwen3-coder:30b", "params": "30B/3.3B", "minVramGb": 24, "downloadSizeGb": 19, "tools": "reliable", "status": "verified", "note": "Top local coder" },
+    { "name": "Llama 3.3 70B", "ollamaTag": "llama3.3:70b", "params": "70B", "minVramGb": 40, "downloadSizeGb": 43, "tools": "usable", "status": "verified", "note": "Near-405B general (not a security model)" }
+  ]
+}

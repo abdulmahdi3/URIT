@@ -1,0 +1,26 @@
+{
+  "note": "Community skills-hub index for URIT (HERMES_ANALYSIS.md cap #7). Fetched + searched by src/main/learning/skillHub.ts. Each entry points at a raw SKILL.md (open standard: YAML frontmatter + markdown body). Hub installs land in QUARANTINE until the user approves them.",
+  "skills": [
+    {
+      "name": "Commit message writer",
+      "url": "https://raw.githubusercontent.com/anthropics/skills/main/git-commit/SKILL.md",
+      "description": "Write clear, conventional git commit messages from a diff.",
+      "author": "community",
+      "tags": ["git", "vcs", "commit"]
+    },
+    {
+      "name": "Code reviewer",
+      "url": "https://raw.githubusercontent.com/anthropics/skills/main/code-review/SKILL.md",
+      "description": "Review a diff for correctness, security and style issues.",
+      "author": "community",
+      "tags": ["review", "quality", "security"]
+    },
+    {
+      "name": "Test writer",
+      "url": "https://raw.githubusercontent.com/anthropics/skills/main/testing/SKILL.md",
+      "description": "Generate focused unit tests for changed code.",
+      "author": "community",
+      "tags": ["testing", "quality"]
+    }
+  ]
+}

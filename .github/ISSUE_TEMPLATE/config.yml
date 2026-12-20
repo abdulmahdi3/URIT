@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Guides
+    url: https://urit.uregant.com/docs/
+    about: How to set up a model, a chat and a shell.
+  - name: A security problem
+    url: https://github.com/abdulmahdi3/URIT/security/advisories/new
+    about: Please report it privately, not as a public issue.

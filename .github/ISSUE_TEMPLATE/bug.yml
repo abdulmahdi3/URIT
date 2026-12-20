@@ -1,0 +1,31 @@
+name: Something is wrong
+description: URIT did something it should not, or did not do something it should.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: URIT version
+      description: Settings › About.
+      placeholder: "2.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Windows 11, Windows 10, macOS, Linux]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did just before, what you expected, and what you saw instead. A picture helps.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Which agent or model, which shell. Please leave out keys, tokens and anything private.
